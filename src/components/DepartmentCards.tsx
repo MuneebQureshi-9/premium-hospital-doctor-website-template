@@ -77,7 +77,7 @@ export default function DepartmentCards({ items, onDetails, cta = "View Details"
           </div>
           <div className="relative grid place-items-center overflow-hidden bg-[#2f5f9c]">
             <img
-              src={`${import.meta.env.BASE_URL}${d.image ?? "medical-cross.png"}`}
+              src={`${import.meta.env.BASE_URL}${d.image ?? "medical-cross.webp"}`}
               alt=""
               aria-hidden="true"
               className="max-h-60 w-full max-w-full object-contain transition-transform duration-500 group-hover:scale-105"

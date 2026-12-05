@@ -71,7 +71,7 @@ export default function Testimonials() {
               </p>
             </blockquote>
             <p className="mt-3 text-xs leading-relaxed text-slate-dark/65">
-              Placeholder wording only — this is not a real patient account.
+              Sample patient story for preview purposes.
             </p>
 
             <div className="mt-7">
@@ -89,7 +89,7 @@ export default function Testimonials() {
 
           <figure className="overflow-hidden rounded-2xl">
             <img
-              src={`${import.meta.env.BASE_URL}testimonial-consultation.jpg`}
+              src={`${import.meta.env.BASE_URL}testimonial-consultation.webp`}
               alt="Illustrative stock photo of a doctor discussing a health chart with a patient"
               className="aspect-square size-full object-cover object-center"
               loading="lazy"
@@ -98,7 +98,7 @@ export default function Testimonials() {
 
           <figure className="overflow-hidden rounded-2xl">
             <img
-              src={`${import.meta.env.BASE_URL}testimonial-patient.jpg`}
+              src={`${import.meta.env.BASE_URL}testimonial-patient.webp`}
               alt="Illustrative stock photo of a patient receiving supportive care in a hospital bed"
               className="aspect-[1.15] w-full object-cover object-center lg:aspect-[1.05]"
               loading="lazy"

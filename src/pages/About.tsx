@@ -30,7 +30,7 @@ export default function About() {
           </div>
           <div className="relative mx-auto grid min-h-[18rem] w-full max-w-[35rem] place-items-center sm:min-h-[24rem] lg:min-h-[31rem]" aria-hidden="true">
             <div className="absolute inset-[8%] rounded-full bg-white/70" />
-            <img src={`${import.meta.env.BASE_URL}medical-cross.png`} alt="" className="relative w-[58%] drop-shadow-[0_1.5rem_1.5rem_rgba(36,74,101,0.2)] sm:w-[52%]" />
+            <img src={`${import.meta.env.BASE_URL}medical-cross.webp`} alt="" className="relative w-[58%] drop-shadow-[0_1.5rem_1.5rem_rgba(36,74,101,0.2)] sm:w-[52%]" width={520} height={520} />
             <span className="absolute bottom-5 right-0 rounded-full bg-white/85 px-4 py-2 text-xs font-medium text-medical shadow-sm">JS Hospital concept preview</span>
           </div>
         </div>

@@ -4,17 +4,109 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>JS Hospital | DHA Phase 1, Karachi</title>
-    <meta name="description" content="JS Hospital, DHA Phase 1, Karachi. Compassionate, patient-focused healthcare. Website demonstration." />
+    <meta name="description" content="Book appointments, find doctors, and get 24/7 emergency care at JS Hospital, DHA Phase 1, Karachi." />
+    <link rel="canonical" href="https://jshospital.netlify.app/" />
     <meta name="theme-color" content="#244A65" />
+    <meta property="og:type" content="website" />
     <meta property="og:title" content="JS Hospital | Your Health. Our Priority." />
-    <meta property="og:description" content="Compassionate healthcare and patient-focused service in DHA Phase 1, Karachi." />
-    <meta property="og:image" content="./logo.png" />
+    <meta property="og:description" content="Book appointments, find doctors, and get 24/7 emergency care at JS Hospital, DHA Phase 1, Karachi." />
+    <meta property="og:url" content="https://jshospital.netlify.app/" />
+    <meta property="og:image" content="https://jshospital.netlify.app/logo.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="JS Hospital | Your Health. Our Priority." />
+    <meta name="twitter:description" content="Book appointments, find doctors, and get 24/7 emergency care at JS Hospital, DHA Phase 1, Karachi." />
+    <meta name="twitter:image" content="https://jshospital.netlify.app/logo.png" />
     <link rel="icon" type="image/png" href="./favicon.png" />
+    <link rel="apple-touch-icon" href="./favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Hospital",
+            "@id": "https://jshospital.netlify.app/#hospital",
+            "name": "JS Hospital",
+            "url": "https://jshospital.netlify.app/",
+            "logo": "https://jshospital.netlify.app/logo.png",
+            "image": "https://jshospital.netlify.app/logo.png",
+            "description": "Book appointments, find doctors, and get 24/7 emergency care at JS Hospital, DHA Phase 1, Karachi.",
+            "telephone": "+92-21-3538-0100",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Plot 14-C, Street 3, DHA Phase 1",
+              "addressLocality": "Karachi",
+              "addressRegion": "Sindh",
+              "addressCountry": "PK"
+            },
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+                "opens": "00:00",
+                "closes": "23:59"
+              }
+            ]
+          },
+          {
+            "@type": "Physician",
+            "name": "Dr. Tariq Mahmood",
+            "medicalSpecialty": "Cardiology",
+            "worksFor": { "@id": "https://jshospital.netlify.app/#hospital" }
+          },
+          {
+            "@type": "Physician",
+            "name": "Dr. Ayesha Siddiqui",
+            "medicalSpecialty": "Pediatrics",
+            "worksFor": { "@id": "https://jshospital.netlify.app/#hospital" }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How do I book an appointment at JS Hospital?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "You can book online through our Appointments page by choosing a department, doctor, preferred date, and time slot, or call our reception desk directly."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is the Emergency department open 24/7?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Our Emergency & Trauma unit, along with core Laboratory and Radiology services, operates 24 hours a day, 7 days a week."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Where is JS Hospital located in Karachi?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "JS Hospital is located in DHA Phase 1, Karachi. You can view the exact location and directions on our Contact page map."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
+    <!-- Hidden static form definition so Netlify Forms detects the React appointment form at build time -->
+    <form name="appointment" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="text" name="name" />
+      <input type="tel" name="phone" />
+      <input type="email" name="email" />
+      <input type="text" name="department" />
+      <input type="text" name="doctor" />
+      <input type="date" name="date" />
+      <input type="text" name="timeSlot" />
+      <textarea name="message"></textarea>
+    </form>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
