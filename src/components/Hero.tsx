@@ -1,6 +1,5 @@
-import { CalendarCheck, Phone } from "lucide-react";
+import { CalendarCheck } from "lucide-react";
 import { Link } from "react-router-dom";
-import { contact } from "../data";
 import { useLanguage } from "../lib/i18n";
 
 export default function Hero() {
@@ -36,20 +35,10 @@ export default function Hero() {
             <span>{t.hero.offerLine3}</span>
           </h2>
           <p className="hero-offer-copy">{t.hero.offerCopy}</p>
-          <div className="mt-6 flex flex-wrap items-center gap-3">
-            <Link to="/appointments" className="btn btn-primary !mt-0">
-              <CalendarCheck size={18} aria-hidden="true" />
-              {t.hero.bookBtn}
-            </Link>
-            <a
-              href={contact.emergencyHref}
-              className="btn btn-ghost !mt-0 border-js-red/35 text-js-red hover:border-js-red hover:bg-js-red hover:text-white"
-              aria-label={`${t.hero.emergencyLabel}: ${contact.emergencyPhone}`}
-            >
-              <Phone size={17} aria-hidden="true" />
-              <span>{t.hero.emergencyLabel}: {contact.emergencyPhone}</span>
-            </a>
-          </div>
+          <Link to="/appointments" className="btn btn-primary">
+            <CalendarCheck size={18} aria-hidden="true" />
+            {t.hero.bookBtn}
+          </Link>
         </div>
       </div>
       <p className="hero-watermark" aria-hidden="true">
