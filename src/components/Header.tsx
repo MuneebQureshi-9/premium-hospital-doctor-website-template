@@ -1,8 +1,7 @@
 import { useEffect, useState } from "react";
 import { NavLink, Link, useLocation } from "react-router-dom";
-import { Menu, Phone, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import Logo from "./Logo";
-import { contact } from "../data";
 
 const links = [
   { to: "/", label: "Home" },
@@ -52,19 +51,12 @@ export default function Header() {
           ))}
         </nav>
 
-        <div className="hidden items-center gap-4 justify-self-end lg:flex">
-          <a
-            href={contact.emergencyHref}
-            aria-label={`24/7 Emergency number ${contact.emergencyPhone}`}
-            className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border border-js-red/30 bg-error-bg/70 px-3 py-1.5 text-xs font-semibold text-js-red transition-colors hover:bg-js-red hover:text-white"
-          >
-            <Phone size={14} aria-hidden="true" />
-            <span>{contact.emergencyPhone}</span>
-          </a>
-          <NavLink to="/contact" className="nav-link whitespace-nowrap text-[13px] text-medical">
-            Contact
-          </NavLink>
-        </div>
+        <NavLink
+          to="/contact"
+          className="nav-link hidden justify-self-end text-[13px] text-medical lg:inline-block"
+        >
+          Contact
+        </NavLink>
 
         <button
           type="button"
@@ -108,15 +100,6 @@ export default function Header() {
               >
                 Contact
               </NavLink>
-            </li>
-            <li className="pt-1">
-              <a
-                href={contact.emergencyHref}
-                className="flex min-h-11 items-center justify-center gap-2 rounded-xl border border-js-red/30 bg-error-bg/70 px-4 py-2.5 text-sm font-semibold text-js-red"
-              >
-                <Phone size={16} aria-hidden="true" />
-                <span>24/7 Emergency: {contact.emergencyPhone}</span>
-              </a>
             </li>
             <li className="pt-2">
               <Link to="/appointments" className="btn btn-primary w-full">
