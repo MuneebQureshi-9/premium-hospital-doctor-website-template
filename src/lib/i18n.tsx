@@ -206,23 +206,11 @@ interface LangContextValue {
 const LangContext = createContext<LangContextValue | null>(null);
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [lang, setLangState] = useState<Lang>(() => {
-    try {
-      const saved = localStorage.getItem("js_hospital_lang");
-      return saved === "ur" ? "ur" : "en";
-    } catch {
-      return "en";
-    }
-  });
+  const [lang, setLangState] = useState<Lang>("en");
 
   useEffect(() => {
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === "ur" ? "rtl" : "ltr";
-    try {
-      localStorage.setItem("js_hospital_lang", lang);
-    } catch {
-      // Ignore storage errors in private browsing
-    }
   }, [lang]);
 
   const setLang = (l: Lang) => setLangState(l);
