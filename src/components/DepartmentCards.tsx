@@ -18,10 +18,14 @@ export default function DepartmentCards({ items, onDetails, cta = "View Details"
           return (
             <article
               key={d.id}
+              onClick={(event) => {
+                if (hasHoverPointer() || on || !(event.target instanceof Element) || event.target.closest("button")) return;
+                setActive(i);
+              }}
               onPointerEnter={(event) => { if (event.pointerType === "mouse" && hasHoverPointer()) setActive(i); }}
               data-reveal
               data-delay={i * 0.06}
-              className={`relative flex min-h-80 flex-col justify-end overflow-hidden rounded-xl bg-linear-to-br from-[#4b83b9] to-medical p-5 text-white transition-[flex] duration-500 ease-[cubic-bezier(.2,.8,.2,1)] lg:min-h-60 ${on ? "lg:flex-[2.4]" : "lg:flex-1"}`}>
+              className={`relative flex min-h-80 cursor-pointer flex-col justify-end overflow-hidden rounded-xl bg-linear-to-br from-[#4b83b9] to-medical p-5 text-white transition-[flex] duration-500 ease-[cubic-bezier(.2,.8,.2,1)] lg:min-h-60 lg:cursor-default ${on ? "lg:flex-[2.4]" : "lg:flex-1"}`}>
               {d.image && <img src={`${import.meta.env.BASE_URL}${d.image}`} alt="" aria-hidden="true"
                 className={`pointer-events-none absolute left-1/2 -translate-x-1/2 object-contain drop-shadow-[0_8px_14px_rgba(181,18,27,0.28)] transition-all duration-500 ${on ? "top-3 size-40 lg:left-[26%] lg:top-1/2 lg:size-48 lg:-translate-y-1/2" : "top-1/2 size-56 -translate-y-1/2 opacity-90 lg:size-44"}`} />
               }
@@ -39,6 +43,7 @@ export default function DepartmentCards({ items, onDetails, cta = "View Details"
                   {d.title}
                 </button>
               </h3>
+              {!on && <span className="relative z-10 mt-1 text-center text-xs text-white/75 lg:hidden">Tap to explore</span>}
               {on && (
                 <div id={`department-details-${d.id}`} className="relative z-10 mt-3 flex flex-col lg:absolute lg:inset-y-3 lg:right-3 lg:mt-0 lg:w-[47%] lg:justify-between lg:rounded-lg lg:bg-white/10 lg:p-4">
                   <div className="flex items-start justify-between gap-3">
