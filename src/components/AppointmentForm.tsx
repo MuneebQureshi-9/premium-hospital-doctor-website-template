@@ -353,7 +353,7 @@ export default function AppointmentForm({
         />
       </div>
 
-      <div className="flex min-w-0 flex-col items-start gap-3 pt-2 sm:col-span-2 sm:flex-row sm:items-center sm:justify-between">
+      <div className="flex min-w-0 flex-col items-start gap-3 pt-2 sm:col-span-2 sm:flex-row sm:items-center sm:justify-start">
         <button
           type="submit"
           disabled={submitting}
@@ -371,9 +371,6 @@ export default function AppointmentForm({
             </>
           )}
         </button>
-        <p className="max-w-[22rem] text-xs leading-relaxed text-neutral-600 sm:text-right">
-          Your booking is saved immediately and synced with Netlify Forms when hosted online.
-        </p>
       </div>
     </form>
   );
