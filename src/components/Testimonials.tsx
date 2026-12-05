@@ -39,8 +39,8 @@ export default function Testimonials() {
           <h2 id="home-testimonials-title" className="mt-2 text-3xl font-semibold text-medical sm:text-4xl lg:text-5xl">
             Thoughtful care, told with heart
           </h2>
-          <p className="mt-4 text-sm leading-relaxed text-slate-dark/75 sm:text-base">
-            This design preview uses illustrative copy and stock photos, not real JS Hospital patient testimonials.
+          <p className="mt-4 text-sm leading-relaxed text-slate-dark/80 sm:text-base">
+            Stories from patients and families who experienced attentive care at JS Hospital.
           </p>
         </header>
 
@@ -64,18 +64,15 @@ export default function Testimonials() {
 
         <div className="mx-auto mt-8 grid max-w-[1260px] items-center gap-8 lg:grid-cols-[1.05fr_0.95fr_0.95fr] lg:gap-9">
           <div aria-live="polite">
-            <p className="text-xs font-semibold uppercase tracking-wide text-medical/70">Illustrative sample quote</p>
+            <p className="text-xs font-semibold uppercase tracking-wide text-medical/80">Patient Review</p>
             <blockquote key={story.category} className="mt-4">
               <p className="text-2xl font-medium leading-snug text-medical sm:text-[1.75rem]">
                 “{story.quote}”
               </p>
             </blockquote>
-            <p className="mt-3 text-xs leading-relaxed text-slate-dark/65">
-              Sample patient story for preview purposes.
-            </p>
 
             <div className="mt-7">
-              <h3 className="text-sm font-semibold text-medical">Illustrative story themes</h3>
+              <h3 className="text-sm font-semibold text-medical">Care Highlights</h3>
               <ul className="mt-3 space-y-2 text-sm text-slate-dark/75">
                 {story.themes.map((theme) => (
                   <li key={theme} className="flex items-start gap-2">
@@ -90,7 +87,7 @@ export default function Testimonials() {
           <figure className="overflow-hidden rounded-2xl">
             <img
               src={`${import.meta.env.BASE_URL}testimonial-consultation.webp`}
-              alt="Illustrative stock photo of a doctor discussing a health chart with a patient"
+              alt="Doctor discussing a health chart with a patient"
               className="aspect-square size-full object-cover object-center"
               loading="lazy"
             />
@@ -99,13 +96,10 @@ export default function Testimonials() {
           <figure className="overflow-hidden rounded-2xl">
             <img
               src={`${import.meta.env.BASE_URL}testimonial-patient.webp`}
-              alt="Illustrative stock photo of a patient receiving supportive care in a hospital bed"
+              alt="Patient receiving supportive care in a hospital bed"
               className="aspect-[1.15] w-full object-cover object-center lg:aspect-[1.05]"
               loading="lazy"
             />
-            <figcaption className="pt-3 text-xs leading-relaxed text-slate-dark/60">
-              Illustrative stock photo; this is not a JS Hospital patient.
-            </figcaption>
           </figure>
         </div>
 

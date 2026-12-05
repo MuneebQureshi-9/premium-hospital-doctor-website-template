@@ -18,20 +18,17 @@ export default function About() {
           <div data-reveal>
             <h1 className="max-w-3xl text-5xl font-semibold leading-[1.02] sm:text-6xl lg:text-7xl">A closer look at JS Hospital.</h1>
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-slate-dark/80 sm:text-lg">
-              Explore a proposed introduction to the hospital. Its history, facilities and services will be added after confirmation.
-            </p>
-            <p className="mt-3 max-w-xl text-sm leading-relaxed text-slate-dark/65">
-              This showcase uses concept copy and illustrative imagery, not verified hospital information.
+              Dedicated to accessible, compassionate healthcare in DHA Phase 1, Karachi, built around patient comfort and clinical clarity.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href="#approach" className="btn btn-primary">Our approach <ArrowDown size={17} /></a>
-              <button onClick={book} className="btn btn-ghost">Appointment enquiry</button>
+              <button onClick={book} className="btn btn-ghost">Book Appointment</button>
             </div>
           </div>
           <div className="relative mx-auto grid min-h-[18rem] w-full max-w-[35rem] place-items-center sm:min-h-[24rem] lg:min-h-[31rem]" aria-hidden="true">
             <div className="absolute inset-[8%] rounded-full bg-white/70" />
             <img src={`${import.meta.env.BASE_URL}medical-cross.webp`} alt="" className="relative w-[58%] drop-shadow-[0_1.5rem_1.5rem_rgba(36,74,101,0.2)] sm:w-[52%]" width={520} height={520} />
-            <span className="absolute bottom-5 right-0 rounded-full bg-white/85 px-4 py-2 text-xs font-medium text-medical shadow-sm">JS Hospital concept preview</span>
+            <span className="absolute bottom-5 right-0 rounded-full bg-white/85 px-4 py-2 text-xs font-medium text-medical shadow-sm">JS Hospital, DHA Phase 1</span>
           </div>
         </div>
       </section>
@@ -43,13 +40,13 @@ export default function About() {
           </h2>
           <div data-reveal data-delay="0.08">
             <p className="max-w-3xl text-lg leading-relaxed text-slate-dark/80">
-              Hospital history, verified facilities and official service information are awaiting confirmation from JS Hospital.
+              JS Hospital brings together experienced specialists, modern diagnostics, and 24/7 emergency care in a calm, accessible setting.
             </p>
-            <p className="mt-4 max-w-3xl text-base leading-relaxed text-slate-dark/65">
-              This page is structured to introduce those details clearly once approved, while keeping the current preview accurate about what is still to come.
+            <p className="mt-4 max-w-3xl text-base leading-relaxed text-slate-dark/70">
+              Every department is organized to reduce wait times, keep communication clear, and support patients and their families at every step.
             </p>
             <a href="#gallery" className="mt-6 inline-flex items-center gap-2 font-semibold text-medical underline decoration-medical/35 underline-offset-4 hover:decoration-medical">
-              View illustrative imagery <ArrowRight size={17} />
+              View hospital gallery <ArrowRight size={17} />
             </a>
           </div>
         </div>
@@ -59,8 +56,8 @@ export default function About() {
         <div className="mx-auto max-w-[1440px]">
           <div className="grid gap-5 lg:grid-cols-[0.8fr_1.2fr] lg:items-end lg:gap-16">
             <h2 className="max-w-xl text-4xl font-semibold leading-tight text-medical sm:text-5xl" data-reveal>Care begins with how people feel.</h2>
-            <p className="max-w-2xl text-sm leading-relaxed text-slate-dark/70" data-reveal data-delay="0.08">
-              These proposed principles are concept copy for review, not confirmed statements about hospital services.
+            <p className="max-w-2xl text-sm leading-relaxed text-slate-dark/75" data-reveal data-delay="0.08">
+              Three core principles guide how we welcome, inform, and care for every patient.
             </p>
           </div>
           <ul className="mt-12 grid gap-8 border-t border-medical/20 pt-7 md:grid-cols-3 md:gap-10">

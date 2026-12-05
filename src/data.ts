@@ -4,15 +4,15 @@
 export const buildingPhoto: string | null = null;
 
 export const contact = {
-  // PLACEHOLDER: Replace with confirmed JS Hospital address, phone numbers, email, and map coordinates
-  address: "Plot 14-C, Street 3, DHA Phase 1, Karachi, Pakistan",
-  phone: "+92 21 3538 0100",
-  phoneHref: "tel:+922135380100",
-  emergencyPhone: "+92 21 3538 0911",
-  emergencyHref: "tel:+922135380911",
-  whatsappNumber: "923001234567", // PLACEHOLDER: International format without '+'
+  // PLACEHOLDER: Fake demo contact details - replace with real JS Hospital details before going live
+  address: "Plot 00-X, Sample Street, DHA Phase 1, Karachi, Pakistan",
+  phone: "+92 21 0000 0100",
+  phoneHref: "tel:+922100000100",
+  emergencyPhone: "+92 21 0000 0911",
+  emergencyHref: "tel:+922100000911",
+  whatsappNumber: "923000000000", // PLACEHOLDER: Fake demo number (international format without '+')
   whatsappMessage: "Assalam-o-Alaikum JS Hospital, I would like to book an appointment or enquire about your services.",
-  email: "info@jshospital-demo.pk", // PLACEHOLDER: Replace with official hospital email
+  email: "info@jshospital-demo.example", // PLACEHOLDER: Fake demo email address
   hours: [
     { label: "Emergency & Trauma", value: "Open 24/7" },
     { label: "OPD & Specialist Clinics", value: "Mon - Sat, 9:00 AM - 9:00 PM" },

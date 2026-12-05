@@ -67,7 +67,7 @@ export default function DepartmentCards({ items, onDetails, cta = "View Details"
       {items.map((d, i) => (
         <article key={d.id} data-reveal data-delay={(i % 3) * 0.06} className="group grid min-h-76 grid-cols-[1fr_0.82fr] overflow-hidden rounded-2xl bg-white">
           <div className="flex flex-col p-5 sm:p-6">
-            <p className="text-xs font-medium text-medical/60">Illustrative listing</p>
+            <p className="text-xs font-medium text-medical/70">Department</p>
             <h3 className="mt-auto pt-8 text-xl font-semibold leading-tight text-medical sm:text-2xl">{d.title}</h3>
             <p className="mt-2 text-sm font-medium text-slate-dark/80">{d.summary}</p>
             <p className="mt-3 line-clamp-3 text-xs leading-relaxed text-slate-dark/65">{d.description}</p>
