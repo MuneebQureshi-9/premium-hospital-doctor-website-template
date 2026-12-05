@@ -19,6 +19,50 @@ body {
 }
 h1, h2, h3 { letter-spacing: -0.02em; line-height: 1.05; }
 
+.site-content { opacity: 0; }
+.site-content--ready { animation: site-content-reveal 700ms cubic-bezier(.22, 1, .36, 1) both; }
+.site-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  background: #f5f9fc;
+  opacity: 1;
+}
+.site-loader__content {
+  position: relative;
+  display: grid;
+  place-items: center;
+  animation: loader-arrive 650ms cubic-bezier(.22, 1, .36, 1) both;
+}
+.site-loader__spinner {
+  position: relative;
+  display: grid;
+  width: clamp(5rem, 16vw, 6rem);
+  aspect-ratio: 1;
+  place-items: center;
+}
+.site-loader__orbit {
+  position: absolute;
+  inset: 0;
+  border: 2px solid rgb(36 74 101 / 12%);
+  border-top-color: var(--color-js-red);
+  border-radius: 50%;
+  animation: loader-orbit 1.1s linear infinite;
+}
+.site-loader__logo {
+  display: block;
+  width: 64%;
+  height: auto;
+  object-fit: contain;
+}
+.site-loader--exiting { animation: loader-depart 650ms cubic-bezier(.76, 0, .24, 1) both; }
+@keyframes loader-orbit { to { transform: rotate(360deg); } }
+@keyframes loader-arrive { from { opacity: 0; transform: translateY(12px) scale(.97); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@keyframes loader-depart { to { opacity: 0; visibility: hidden; } }
+@keyframes site-content-reveal { from { opacity: 0; filter: blur(3px); transform: translateY(8px); } to { opacity: 1; filter: blur(0); transform: translateY(0); } }
+
 .hero-section, header, footer, .home-quick-access, .home-about-section, .home-services-section, .home-specialists-section, .home-testimonials-section, .home-patient-info-section, .about-page, .about-story-section, .about-approach-section, .directory-page, .directory-doctors-section, .directory-departments-section, .appointment-section, .gallery-section {
   font-family: "Poppins", "Segoe UI", sans-serif;
 }
@@ -258,4 +302,10 @@ h1, h2, h3 { letter-spacing: -0.02em; line-height: 1.05; }
   .hero-offer-copy { margin-top: 0.4rem; font-size: 0.75rem; line-height: 1.3; }
   .hero-offer .btn { min-height: 38px; margin-top: 0.5rem; padding: 0.45rem 0.75rem; font-size: 0.75rem; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .ecg { animation: none; } * { transition-duration: .01ms !important; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .ecg, .site-loader__orbit { animation: none; }
+  .site-loader--exiting { animation-duration: 100ms; }
+  .site-content--ready { animation-duration: 100ms; }
+  * { transition-duration: .01ms !important; }
+}
