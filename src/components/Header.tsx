@@ -113,9 +113,9 @@ export default function Header() {
             <li className="pt-1">
               <a
                 href={contact.emergencyHref}
-                className="flex min-h-11 items-center justify-center gap-2 rounded-xl border border-js-red/30 bg-error-bg/70 px-4 py-2.5 text-sm font-semibold text-js-red"
+                className="flex min-h-11 items-center justify-center gap-2 rounded-full border border-medical/25 bg-pale px-4 py-2.5 text-sm font-semibold text-medical transition-colors hover:bg-sky"
               >
-                <Phone size={16} aria-hidden="true" />
+                <Phone size={16} className="text-js-red" aria-hidden="true" />
                 <span>24/7 Emergency: {contact.emergencyPhone}</span>
               </a>
             </li>
